@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Wolt Hebrew",
+  "version": "1.0",
+  "description": "Redirects wolt.com/en/* to wolt.com/he/*",
+  "permissions": ["tabs"],
+  "host_permissions": ["*://wolt.com/*", "*://*.wolt.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
